@@ -1,0 +1,20 @@
+{
+  "name": "cirq_google",
+  "package": "cirq-google",
+  "version": "1.0.0",
+  "title": "مكتبة cirq_google — مكتبة cirq_google للغة APL للغة APL",
+  "description": "مكتبة cirq_google للغة APL. كلمات عربية للغة APL تلف حزمة cirq_google.",
+  "entry": "cirq_google_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cirq-google"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cirq_google"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cirq_google"
+}
